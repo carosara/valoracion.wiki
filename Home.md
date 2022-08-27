@@ -1,6 +1,8 @@
 Welcome to the valoracion wiki!
 
- Caso práctico Veterinaria.(Filtración datos privados de clientes)
+
+
+Caso práctico Veterinaria.(Filtración datos privados de clientes)
 
 1)La filtración de datos privados no fue intencional, pero pudo ser evitado. Se cometió una infracción, tanto el dueño de la veterinaria como los dueños de las mascotas pueden tomar acciones legales.
 2) Fue vulnerada la Ley 25.326 de Protección de Datos Personales (art.10, art.31), el tratamiento de datos personales es ilícito cuando el titular no hubiere prestado su consentimiento libre, expreso e informado, el que deberá constar por escrito o por otro medio. 
