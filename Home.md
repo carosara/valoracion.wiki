@@ -1,0 +1,8 @@
+Welcome to the valoracion wiki!
+
+ Caso práctico Veterinaria.(Filtración datos privados de clientes)
+
+1)La filtración de datos privados no fue intencional, pero pudo ser evitado. Se cometió una infracción, tanto el dueño de la veterinaria como los dueños de las mascotas pueden tomar acciones legales.
+2) Fue vulnerada la Ley 25.326 de Protección de Datos Personales (art.10, art.31), el tratamiento de datos personales es ilícito cuando el titular no hubiere prestado su consentimiento libre, expreso e informado, el que deberá constar por escrito o por otro medio. 
+3) Podría realizar una denuncia a la Dirección Nacional de Protección de datos personales, por incumplimiento de la ley 25.326. 
+4) Según la Ley 25.326, . El programador debe adoptar las medidas necesarias para garantizar la seguridad y confidencialidad de los datos personales. Según el Código Penal, se aplicará la pena de prisión a quienes cometan los delitos: Acceder, de cualquier forma, a un banco de datos personales a sabiendas e ilegítimamente, o violando sistemas de confidencialidad y seguridad de datos. En este caso, el programador sería pasible de sanción ya que ni la veterinaria, ni los dueños de los animales ni el servidor son los que han ejecutado el acto.-
